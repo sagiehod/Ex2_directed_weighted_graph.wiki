@@ -15,8 +15,14 @@ When the agents start the game they are slow but when they start catching Pokemo
 **The course of the Pokemon game is divided into stages-**
 The first three stages and the last stage are performed in the main class of the game: Ex2.
 
+# How to play? 
+**Running the game through "Ex2" class.**
 
-
+- **Enter your ID number and choose a level for the game.**  
+![](https://scontent.ftlv1-1.fna.fbcdn.net/v/t1.0-9/131751473_4190491007634575_3390976447921390446_n.jpg?_nc_cat=100&ccb=2&_nc_sid=730e14&_nc_ohc=ocRjyPTjnXgAX-opBJV&_nc_ht=scontent.ftlv1-1.fna&oh=570e641da89cd4f85253d77193fd69f3&oe=6004B292)
+ 
+- **Start playing:**
+![](https://scontent.ftlv1-1.fna.fbcdn.net/v/t1.0-9/131924659_4190532480963761_7792190410330152338_o.jpg?_nc_cat=107&ccb=2&_nc_sid=730e14&_nc_ohc=DtQ7dx9nZpwAX9OaGs8&_nc_ht=scontent.ftlv1-1.fna&oh=a9e6fcf41030493c5d7a1009d85de562&oe=6005C8A1)
 
 # Game solution
 ## _In stage a:_
