@@ -72,6 +72,9 @@ and displays each Pokemon by image, according to their value.
  by entering a 9-digit ID card and by entering the game stage where you want to play.
 * In the music department - we created the music for the game. The music is played in 2 songs, the first when you try to enter the game and the second changes when you manage to enter the game and start playing.
 
+- **Graph view**
+![](https://scontent.ftlv1-1.fna.fbcdn.net/v/t1.0-9/132016401_4190532357630440_5603357511748779052_o.jpg?_nc_cat=102&ccb=2&_nc_sid=730e14&_nc_ohc=myR1rFuY9WwAX_ERLHr&_nc_oc=AQmmNcmwC7LCjs8TUKTNvAK9Km4AULHmlFpwKF6FfMiSvDDCwi2W4bcJqiXsq6daJcNBAhJXjMyDycMXWn-PIE-n&_nc_ht=scontent.ftlv1-1.fna&oh=26ad5eeccbe52197b271403addc37db5&oe=60066F4F)
+
 ## _In stage e_
 We created the run function in the Ex2 class that runs the game, 
 in which we called all the functions that create the course of the game:
