@@ -1,17 +1,17 @@
-# ****Welcome to the Ex2_directed_weighted_graph wiki!****
+## Welcome to the Ex2_directed_weighted_graph wiki!
 
-## Pokemon Game 
+# Pokemon Game 
 This is a world of Pokemon and agents, where there are simple Pokemon and rare Pokemon.
 Agents want to catch as many Pokemon as possible and of course they prefer the rare ones among them.
 Each agent earns points by capturing a Pokemon, if he captured a higher value Pokemon then his points also cost more.
 When the agents start the game they are slow but when they start catching Pokemon and their points go up it excites them and they become faster.
 
-## The problem of the game-
+# The problem of the game-
 1. The Pokemon world is big and there are many ways agents can go, so agents have to choose the shortest way to catch Pokemon.
 2. The game has a limited time and the agents want to reach the Pokemon and catch as many of them as possible, without missing a beat.
 3. After agents capture a Pokemon, another Pokemon is added to the world at a random location, so after each Pokemon capture the agents have to find the location of the new Pokemon and reach them.
 
-## solution-
+# solution-
 **The course of the Pokemon game is divided into stages-**
 The first three stages and the last stage are performed in the main class of the game: Ex2.
 
