@@ -24,6 +24,13 @@ The first three stages and the last stage are performed in the main class of the
 - **Start playing:**
 ![](https://scontent.ftlv1-1.fna.fbcdn.net/v/t1.0-9/131924659_4190532480963761_7792190410330152338_o.jpg?_nc_cat=107&ccb=2&_nc_sid=730e14&_nc_ohc=DtQ7dx9nZpwAX9OaGs8&_nc_ht=scontent.ftlv1-1.fna&oh=a9e6fcf41030493c5d7a1009d85de562&oe=6005C8A1)
 
+# How to open the pokimon game from jar :
+- Open the cmd and type the following command : java -jar Ex2.jar
+now the display system will work and you can start playing according to the instructions above.
+
+- There is another option and that is to run the game directly as follows: The command must be registered: java -jar Ex2 (ID nimber) (level) 
+- after this the game will start directly without a complete display.
+
 # Game solution
 ## _In stage a:_
 We positioned the agents for the first time by the function –.agentsFirstPlaceByValue
