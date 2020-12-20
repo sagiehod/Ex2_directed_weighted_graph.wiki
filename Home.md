@@ -82,35 +82,5 @@ in which we called all the functions that create the course of the game:
  the music working in parallel by thread.
 The other classes of the stage D display work in parallel as the game runs.
 
+![](https://scontent.ftlv1-1.fna.fbcdn.net/v/t1.0-9/131943092_4191888110828198_244938017673242143_n.jpg?_nc_cat=107&ccb=2&_nc_sid=730e14&_nc_ohc=BOeU6tmEgdIAX-gMkJD&_nc_ht=scontent.ftlv1-1.fna&oh=56bef55e6bd1b2e2d39c0b45fc5191b4&oe=60041286)
 
-
-|        LEVEL       |    MOVE     |     GRADES |                                                                                                                               
-| ------------------ | ----------------       |
-|  0                 |  178     |            140 |       
-|  1                 |  426 |           521    |                   
-|  2                 |  205|           255    |                   
-|  3                 |  485 |           867     |                   
-|  4                 | 205|            289    |                   
-|  5                 |  439 |            598     |                   
-|  6                 | 161 |          79    |                   
-|  7                 | 401 |           349    |                   
-| 8                  |  176 |         125    |                   
-|  9                 |  403 |           415    |  
-|  10                |  176 |           159    |                  
-|  11                | 585 |            1745     |       
-|  12                |  160 |          66    |                   
-|  13                |  405 |          310    |                   
-|  14                |  193 |           110     |                   
-|  15                |  379|           287    |                   
-|  16                | 190 |           163    |                   
-|  17                |  503 |           718     |                   
-|  18                | 157 |           40     |                   
-| 19                 |  408 |           279     |                   
-|  20                |  199 |           145     |                   
-|  21                |  410 |           315    |
-| 22                 |  209 |           236    |                   
-|  23                |  533 |           752     |           
-        
-
-                   
-                        
