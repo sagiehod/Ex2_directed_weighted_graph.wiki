@@ -34,33 +34,37 @@ At this point we used comparator and sort to sort the list of Pokemon that is on
 ## _In stage b_:
 We have created a way to move the agents in the graph from point to point by the moveAgent function in such a way that they reach each Pokemon that is on the graph with as few moves as possible, but in an efficient way that each agent catches as many Pokemon as possible and its value increases.
 In the above function we used the CL_Agentn class through which we get the type of agents. 
-And also the CL_Pokemon class, through which we got details about the Pokemon: type, position in the graph, value and more.
+And also the CL_Pokemon class, through which we got details about the Pokemon: 
+type, position in the graph, value and more.
 And we had to find the best and fastest way for them to get to Pokemon with the lowest distance.
 * First, we created a priority queue where we sort the agents by their speeds, to optimize the game score.
 * We created a getEdgeClose function where we check for each agent which Pokemon is closest to it and we did this using the DWGraph_Algo class where we used the Dijkstra algorithm to find the shortestpathDist-
-which checks what the shortest path is and returns the weight of the rib (dest) and finds the shortest path for each agent. Which is closest to it.
+which checks what the shortest path is and returns the weight of the edge (dest) and finds the shortest path for each agent. 
+Which is closest to it.
  And there it is sent. 
 The location is defined by its side has src, dest)) and dest is the vertex to which it should reach.
-* Next, we used the init function which loads the graph, gets the list of agents and by the function we created places them, and the Pokemon positions by the Arena class and places them in the graph.
-* We then used the shortestpath function (which is based on the Dykestra algorithm) to save the shortest trajectory and by the chooseNextEdge method to send the agent to his next rib each time as part of the trajectory to the rib the Pokemon is on,
+* Next, we used the init function which loads the graph, gets the list of agents and by the function we created places them, 
+and the Pokemon positions by the Arena class and places them in the graph.
+* We then used the shortestpath function (which is based on the Dykestra algorithm) to save the shortest trajectory and by the chooseNextEdge method to send the agent to his next edge each time as part of the trajectory to the edge the Pokemon is on,
  it calculates for each agent the vertex it needs to reach.
 * And so we created the movement of agents and the perception of the Pokemon by them.
 
 ## _In stage c_ :
-We used the function of calculating the time calcTimeToNextEvent which comes before the move and its purpose is to calculate the delay time between one move and the other move and it works as follows:
-She calculates how much time is left for each agent until the next event, that the next event can be either get to the top of his dest or get to the earlier Pokemon of the two.
+- We used the function of calculating the time calcTimeToNextEvent which comes before the move and its purpose is to calculate the delay time between one move and the other move and it works as follows:
+She calculates how much time is left for each agent until the next event, 
+that the next event can be either get to the top of his dest or get to the earlier Pokemon of the two.
  Then take the minimum out of all the agents.
  This is the delay time until the next move.
 It's better not to miss Pokemon and also so that we do not have to wait for the vertex (and to get to the number itself).
 If it's to get to Pokemon - the distance between the agent and Pokemon that is on the same side of it the distance between them the parts of the speed, and we also did double a million - to bring it to a scale that would be possible to work with integers.
-And if it's between the agent and the end of the rib - then we took the distance between his postion and the postion of the vertex (dest)
+And if it's between the agent and the end of the edge - then we took the distance between his postion and the postion of the vertex (dest)
 We went through an agent agent and attached the closest Pokemon to him, which no agent has yet caught.
 
 ## _In stage d_ :
 At this point we created the game entry, the graph display, and the background music, by 4 departments.
 The main one among them is the Game_Panel which works in parallel by thred, in this department we implemented methods such as:
 *  Game_Panel- We created the graph moment view by image, drawGraph- which shows the graph, 
-the vertices on it and the ribs.
+the vertices on it and the edges.
  And also: - drawAgants shows the agents by image.
 >  drawPokemons- which displays the Pokemon received through the CL_Pokemon class by type, 
 and displays each Pokemon by image, according to their value.
