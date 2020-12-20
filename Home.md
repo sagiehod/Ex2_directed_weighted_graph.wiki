@@ -86,7 +86,7 @@ The other classes of the stage D display work in parallel as the game runs.
 
 |        LEVEL       |    MOVE     |     GRADES |                                                                                                                               
 | ------------------ | ----------------       |
-|  0                 |  178     |            140     |       
+|  0                 |  178     |            140 |       
 |  1                 |  426 |           521    |                   
 |  2                 |  205|           255    |                   
 |  3                 |  485 |           867     |                   
@@ -109,7 +109,8 @@ The other classes of the stage D display work in parallel as the game runs.
 |  20                |  199 |           145     |                   
 |  21                |  410 |           315    |
 | 22                 |  209 |           236    |                   
-|  23                 |  533 |           752     |                   
+|  23                |  533 |           752     |           
+        
 
                    
                         
